@@ -1,5 +1,6 @@
-# BeamNG.drive Dashboard for AWTRIX NG — ULANZI TC001
 
+# BeamNG.drive Dashboard for AWTRIX NG — ULANZI TC001
+<img width="1280" height="960" alt="photo_2026-12-19_01-34-32" src="https://github.com/user-attachments/assets/0b73639b-319b-465e-afb2-7a7b68f4b4c7" />
 A real-time vehicle dashboard for the **ULANZI TC001 running AWTRIX NG**. The project reads vehicle telemetry from BeamNG.drive, processes it on a Windows PC, and sends a rendered dashboard to the clock.
 
 > [!IMPORTANT]
