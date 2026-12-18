@@ -1,0 +1,15 @@
+C:\Users\Ve5os\source\repos\BeamNG-Dashboard-Awtrix\BeamNG-Dashboard-Awtrix\obj\Debug\net10.0\BeamNG-Dashboard-Awtrix.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ve5os\source\repos\BeamNG-Dashboard-Awtrix\BeamNG-Dashboard-Awtrix\obj\Debug\net10.0\BeamNG-Dashboard-Awtrix.AssemblyInfoInputs.cache
+C:\Users\Ve5os\source\repos\BeamNG-Dashboard-Awtrix\BeamNG-Dashboard-Awtrix\obj\Debug\net10.0\BeamNG-Dashboard-Awtrix.AssemblyInfo.cs
+C:\Users\Ve5os\source\repos\BeamNG-Dashboard-Awtrix\BeamNG-Dashboard-Awtrix\obj\Debug\net10.0\BeamNG-Dashboard-Awtrix.csproj.CoreCompileInputs.cache
+C:\Users\Ve5os\source\repos\BeamNG-Dashboard-Awtrix\BeamNG-Dashboard-Awtrix\bin\Debug\net10.0\BeamNG-Dashboard-Awtrix.exe
+C:\Users\Ve5os\source\repos\BeamNG-Dashboard-Awtrix\BeamNG-Dashboard-Awtrix\bin\Debug\net10.0\BeamNG-Dashboard-Awtrix.deps.json
+C:\Users\Ve5os\source\repos\BeamNG-Dashboard-Awtrix\BeamNG-Dashboard-Awtrix\bin\Debug\net10.0\BeamNG-Dashboard-Awtrix.runtimeconfig.json
+C:\Users\Ve5os\source\repos\BeamNG-Dashboard-Awtrix\BeamNG-Dashboard-Awtrix\bin\Debug\net10.0\BeamNG-Dashboard-Awtrix.dll
+C:\Users\Ve5os\source\repos\BeamNG-Dashboard-Awtrix\BeamNG-Dashboard-Awtrix\bin\Debug\net10.0\BeamNG-Dashboard-Awtrix.pdb
+C:\Users\Ve5os\source\repos\BeamNG-Dashboard-Awtrix\BeamNG-Dashboard-Awtrix\obj\Debug\net10.0\BeamNG-Dashboard-Awtrix.dll
+C:\Users\Ve5os\source\repos\BeamNG-Dashboard-Awtrix\BeamNG-Dashboard-Awtrix\obj\Debug\net10.0\refint\BeamNG-Dashboard-Awtrix.dll
+C:\Users\Ve5os\source\repos\BeamNG-Dashboard-Awtrix\BeamNG-Dashboard-Awtrix\obj\Debug\net10.0\BeamNG-Dashboard-Awtrix.pdb
+C:\Users\Ve5os\source\repos\BeamNG-Dashboard-Awtrix\BeamNG-Dashboard-Awtrix\obj\Debug\net10.0\BeamNG-Dashboard-Awtrix.genruntimeconfig.cache
+C:\Users\Ve5os\source\repos\BeamNG-Dashboard-Awtrix\BeamNG-Dashboard-Awtrix\obj\Debug\net10.0\ref\BeamNG-Dashboard-Awtrix.dll
+C:\Users\Ve5os\source\repos\BeamNG-Dashboard-Awtrix\BeamNG-Dashboard-Awtrix\obj\Debug\net10.0\BeamNG-D.8B643D11.Up2Date
